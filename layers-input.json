@@ -23,8 +23,8 @@
   },
   "collections": [
     {
-      "collection_id": "fdap-2025b-cocoa-peru-2024",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-commodities/fdap-2025b/cocoa-peru-2024/stac-collection.json",
+      "collection_id": "commodities/fdap-2025b/cocoa-peru-2024",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-commodities/fdap-2025b/cocoa-peru-2024/collection.json",
       "assets": [
         {
           "id": "cocoa-peru-2024-cog",
@@ -36,8 +36,8 @@
       ]
     },
     {
-      "collection_id": "iucn-richness-2025",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-iucn/stac-collection.json",
+      "collection_id": "iucn",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-iucn/collection.json",
       "assets": [
         {
           "id": "combined-sr-cog",
@@ -96,8 +96,8 @@
       ]
     },
     {
-      "collection_id": "wdpa",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-wdpa/wdpa/stac-collection.json",
+      "collection_id": "wdpa/wdpa",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-wdpa/wdpa/collection.json",
       "assets": [
         {
           "id": "wdpa-pmtiles",
@@ -113,8 +113,8 @@
       ]
     },
     {
-      "collection_id": "irrecoverable-carbon",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-carbon/stac-collection.json",
+      "collection_id": "carbon",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-carbon/collection.json",
       "assets": [
         {
           "id": "v2-vulnerable-2024-cog",
@@ -125,8 +125,8 @@
       ]
     },
     {
-      "collection_id": "cgls-lc100-2019",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-land-cover/cgls-lc100-2019/stac-collection.json",
+      "collection_id": "land-cover/cgls-lc100-2019",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-land-cover/cgls-lc100-2019/collection.json",
       "assets": [
         {
           "id": "cgls-lc100-2019-cog",
@@ -136,8 +136,8 @@
       ]
     },
     {
-      "collection_id": "wetlands-glwd-v2",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-wetlands/glwd/stac-collection.json",
+      "collection_id": "wetlands/glwd",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-wetlands/glwd/collection.json",
       "assets": [
         {
           "id": "glwd-main-class-cog",
@@ -150,13 +150,13 @@
   ],
   "plugins": [
     {
-      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/mcp.js",
+      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/mcp.js",
       "options": {
         "url": "https://duckdb-mcp.nrp-nautilus.io/mcp",
         "prompt": "geospatial-analyst"
       }
     },
-    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/hex.js"
+    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/hex.js"
   ],
   "export": true
 }
